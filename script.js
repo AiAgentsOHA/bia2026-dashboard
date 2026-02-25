@@ -152,6 +152,7 @@ function selectVenture(id) {
             <div class="p-title">${v.category}</div>
             <div class="p-name">${v.name}</div>
             <div class="p-desc">${v.project_title}</div>
+            ${v.liner && v.liner !== 'No project description provided.' ? `<div style="margin-top: 12px; font-style: italic; color: var(--text-muted); padding-left: 12px; border-left: 2px solid var(--accent)">${v.liner}</div>` : ''}
         </div>
         
         <div class="tags-row">
@@ -166,19 +167,19 @@ function selectVenture(id) {
                 <div class="s-val">${v.overall_score.toFixed(1)}</div>
             </div>
             <div class="score-block">
-                <div class="s-lbl">TECHNICAL</div>
+                <div class="s-lbl">TECHNICAL (30)</div>
                 <div class="s-val">${v.score_technical.toFixed(1)}</div>
             </div>
             <div class="score-block">
-                <div class="s-lbl">MARKET</div>
+                <div class="s-lbl">MARKET (30)</div>
                 <div class="s-val">${v.score_market.toFixed(1)}</div>
             </div>
             <div class="score-block">
-                <div class="s-lbl">FINANCIAL</div>
+                <div class="s-lbl">FINANCIAL (20)</div>
                 <div class="s-val">${v.score_financial.toFixed(1)}</div>
             </div>
             <div class="score-block">
-                <div class="s-lbl">TEAM</div>
+                <div class="s-lbl">TEAM (20)</div>
                 <div class="s-val">${v.score_team.toFixed(1)}</div>
             </div>
         </div>
