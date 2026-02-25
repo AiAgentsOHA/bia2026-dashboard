@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueInvest Africa 2026</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background Video -->
+    <div class="video-background">
+        <video autoplay muted loop id="bg-video">
+            <source src="assets/background.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- Top Navigation / Header -->
+    <header class="glass-panel">
+        <div class="header-left">
+            <div class="logo">BIA 2026</div>
+            <div class="header-titles">
+                <h1>BlueInvest Africa Portfolio</h1>
+                <p>OCEAN ECONOMY INNOVATION • AFRICA</p>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="stat-pill">
+                <span class="label">REVIEW DATE</span>
+                <span class="value">February 2026</span>
+            </div>
+            <div class="stat-pill">
+                <span class="label">VERSION</span>
+                <span class="value">Final Selection</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main KPIs -->
+    <div class="kpi-container">
+        <div class="glass-panel kpi-card">
+            <div class="kpi-value" id="kpi-total">100</div>
+            <div class="kpi-label">TOTAL APPLICANTS</div>
+        </div>
+        <div class="glass-panel kpi-card">
+            <div class="kpi-value" id="kpi-screened">43</div>
+            <div class="kpi-label">VALID SUBMISSIONS</div>
+        </div>
+        <div class="glass-panel kpi-card">
+            <div class="kpi-value" id="kpi-selected">38</div>
+            <div class="kpi-label">SELECTED (TOP 60)</div>
+        </div>
+        <div class="glass-panel kpi-card">
+            <div class="kpi-value" id="kpi-avg-score">--</div>
+            <div class="kpi-label">AVG SCORE (SELECTED)</div>
+        </div>
+    </div>
+
+    <!-- Two-column Layout -->
+    <div class="dashboard-layout">
+        
+        <!-- Left Sidebar: Venture List -->
+        <aside class="sidebar glass-panel">
+            <div class="sidebar-header">
+                <div>#</div>
+                <div>VENTURE</div>
+                <div>SCORE</div>
+                <div>CATEGORY</div>
+            </div>
+            <div class="sidebar-meta" id="sidebar-meta">
+                Showing 38 of 100 applications
+            </div>
+            <div class="venture-list" id="venture-list">
+                <!-- Javascript will populate this list -->
+            </div>
+        </aside>
+
+        <!-- Right Main: Profile View -->
+        <main class="main-content">
+            <!-- Selected Profile Panel -->
+            <div class="glass-panel profile-card" id="profile-container">
+                <div class="profile-placeholder">
+                    <h2>Select a venture from the sidebar to view its innovation profile.</h2>
+                </div>
+                <!-- Profile content injected via JS -->
+            </div>
+        </main>
+        
+        <!-- Right Sidebar: Aggregated Stats & Distribution -->
+        <aside class="stats-sidebar">
+            <div class="glass-panel widget">
+                <h3>Innovation Categories</h3>
+                <div class="chart-container" id="category-chart">
+                    <!-- Progress bars injected via JS -->
+                </div>
+            </div>
+            
+            <div class="glass-panel widget">
+                <h3>Tier Distribution</h3>
+                <div class="chart-container" id="tier-chart">
+                     <!-- Inject stats -->
+                </div>
+            </div>
+            
+            <div class="glass-panel widget">
+                <h3>Key Metrics</h3>
+                <div class="metrics-grid">
+                    <div class="metric-box">
+                        <div class="val" id="metric-fail">74</div>
+                        <div class="lbl">GATE: FAIL</div>
+                    </div>
+                    <div class="metric-box">
+                        <div class="val" id="metric-pass">26</div>
+                        <div class="lbl">GATE: PASS</div>
+                    </div>
+                    <div class="metric-box">
+                        <div class="val" id="metric-incomplete">57</div>
+                        <div class="lbl">INCOMPLETE</div>
+                    </div>
+                    <div class="metric-box">
+                        <div class="val" id="metric-max">89</div>
+                        <div class="lbl">MAX SCORE</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
